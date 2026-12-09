@@ -12,7 +12,7 @@
     "authentication"
   ],
   "author": "Sven Thirion",
-  "license": "ISC",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sthirion/mfa-totp"
