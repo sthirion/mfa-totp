@@ -46,3 +46,7 @@ console.log(`Generated TOTP: ${totp}`);
 const remainingTime = getTOTPValidity();
 console.log(`TOTP is valid for another ${remainingTime} seconds.`);
 ```
+
+## License
+
+[MIT](LICENSE)
